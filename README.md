@@ -60,6 +60,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense) – Autocompletes filenames.
 - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) – Spelling checker for source code.
+- [JSON & CSV Bench](https://marketplace.visualstudio.com/items?itemName=woodbetweenstudio.json-csv-bench) – View CSV or a JSON array as a table, convert between JSON and CSV, and format, validate and repair JSON locally.
 - [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree) – Highlights TODO comments in files.
 
 ## Version Control & Git
