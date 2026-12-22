@@ -58,6 +58,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Productivity
 
+- [MenuMenu](https://github.com/lbarjak/MenuMenu) – Organizes frequently used VS Code commands into customizable desktop panels on Linux.
 - [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense) – Autocompletes filenames.
 - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) – Spelling checker for source code.
 - [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree) – Highlights TODO comments in files.
