@@ -1,41 +1,88 @@
-doc "Awesome Name" {
+doc "Awesome Visual Studio Code" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1021722365.svg)](https://doi.org/10.5281/zenodo.19682088) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of awesome Visual Studio Code extensions, resources, themes, and tools.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Visual Studio Code (VS Code) is a popular, open-source code editor developed by Microsoft, known for its extensibility, speed, and support for multiple programming languages.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Visual Studio Code Website](https://code.visualstudio.com/) – Official homepage with downloads and documentation.
+    | - [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/vscode) – Browse and install extensions.
+    | - [Visual Studio Code Documentation](https://code.visualstudio.com/docs) – Official guides and API references.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "General Extensions" {
+    | - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) – Code formatter supporting multiple languages.
+    | - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) – Launch a local development server with live reload.
+    | - [Bracket Pair Colorizer 2](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer-2) – Colorizes matching brackets.
+  }
+
+  section "Language-Specific Extensions" {
+    | - [Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) – Python language support and debugging.
+    | - [Go Extension](https://marketplace.visualstudio.com/items?itemName=golang.Go) – Go language support.
+    | - [Rust Analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) – Rust language support.
+    | - [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack) – Java development tools.
+  }
+
+  section "Themes & Appearance" {
+    | - [One Dark Pro](https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.Material-theme) – Atom's One Dark theme.
+    | - [Dracula Official](https://marketplace.visualstudio.com/items?itemName=dracula-theme.theme-dracula) – Dark theme loved by developers.
+    | - [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme) – Icon theme for VS Code.
+  }
+
+  section "Productivity" {
+    | - [Path Intellisense](https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense) – Autocompletes filenames.
+    | - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) – Spelling checker for source code.
+    | - [Todo Tree](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree) – Highlights TODO comments in files.
+  }
+
+  section "Version Control & Git" {
+    | - [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) – Supercharges Git capabilities in VS Code.
+    | - [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph) – Visualize Git history graph.
+  }
+
+  section "Debugging" {
+    | - [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome) – Debug JavaScript code in Chrome.
+    | - [PHP Debug](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug) – PHP debugging with Xdebug.
+  }
+
+  section "Containers & Cloud" {
+    | - [Remote - Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) – Develop inside Docker containers.
+    | - [Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-azure-extension-pack) – Full suite of Azure extensions.
+  }
+
+  section "Learning & Tutorials" {
+    | - [VS Code YouTube Channel](https://www.youtube.com/c/Code) – Official tutorials and announcements.
+    | - [Learn Visual Studio Code](https://www.learnvscodetutorial.com/) – Independent learning resources.
+    | - [VS Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks) – Productivity tips.
+  }
+
+  section "Community & Forums" {
+    | - [VS Code Discussions](https://github.com/microsoft/vscode/discussions) – Community questions and feedback.
+    | - [r/vscode on Reddit](https://www.reddit.com/r/vscode/) – Discussions, tips, and extensions.
+    | - [VS Code Gitter](https://gitter.im/Microsoft/vscode) – Chat with other VS Code users.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Microsoft](https://github.com/brandonhimpfen/awesome-microsoft)**
+    | - **[Awesome Node.js](https://github.com/brandonhimpfen/awesome-nodejs)**
+    | - **[Awesome GitHub](https://github.com/brandonhimpfen/awesome-github)**
   }
 
   section "Contribute" {
@@ -45,17 +92,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
