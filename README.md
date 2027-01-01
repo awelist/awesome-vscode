@@ -46,6 +46,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Go Extension](https://marketplace.visualstudio.com/items?itemName=golang.Go) – Go language support.
 - [Rust Analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) – Rust language support.
 - [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack) – Java development tools.
+- [gosc for VS Code](https://marketplace.visualstudio.com/items?itemName=BrandonHimpfen.vscode-gosc) – Language support for gosc (.gsc) programs that compile to Go.
+- [mdsc for VS Code](https://marketplace.visualstudio.com/items?itemName=BrandonHimpfen.vscode-mdsc) – Language support for mdsc (.mds) documents that compile to deterministic Markdown.
 
 ## Themes & Appearance
 
